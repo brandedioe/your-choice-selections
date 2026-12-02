@@ -10,6 +10,12 @@ demo build, captured 2 December 2026.
 
 ![Homepage](screenshots/homepage.png)
 
+## Walkthrough (64 seconds)
+
+A narrated slideshow tour of the finished demo — the homepage, a service
+page, the contact page and the blog:
+[your-choice-walkthrough.mp4](walkthrough/your-choice-walkthrough.mp4)
+
 ## Why it exists
 
 A home-care business needed a website that explained its services and let
@@ -92,13 +98,14 @@ All screenshots captured 2 December 2026 from the finished demo build.
   above their heading instead of below it, and the hero keeps an empty
   space where the old counter was deleted. Elementor would not let me
   reorder those widgets; a rebuild would lay the sections out fresh.
-- No walkthrough video yet.
 
 ## What is in this repo
 
 - `README.md` — this file
 - `revamp-copy.md` — the replacement copy written for the revamp
 - `screenshots/` — full-page screenshots of the finished site
+- `walkthrough/your-choice-walkthrough.mp4` — a 64-second narrated
+  slideshow tour of the finished demo
 
 ## What is NOT in this repo
 
